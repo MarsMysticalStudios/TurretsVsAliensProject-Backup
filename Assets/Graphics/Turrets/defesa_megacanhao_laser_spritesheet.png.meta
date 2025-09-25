@@ -1,0 +1,1350 @@
+fileFormatVersion: 2
+guid: bbb3631bd15a860449088d6494e13b5b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4828545033550256645
+    second: defesa_megacanhao_laser_spritesheet_0
+  - first:
+      213: 482912563916609680
+    second: defesa_megacanhao_laser_spritesheet_1
+  - first:
+      213: -3092410420181278949
+    second: defesa_megacanhao_laser_spritesheet_2
+  - first:
+      213: 8120401002161455348
+    second: defesa_megacanhao_laser_spritesheet_3
+  - first:
+      213: -2768340299400001812
+    second: defesa_megacanhao_laser_spritesheet_4
+  - first:
+      213: 7079130266756197048
+    second: defesa_megacanhao_laser_spritesheet_5
+  - first:
+      213: 2316792032240167978
+    second: defesa_megacanhao_laser_spritesheet_6
+  - first:
+      213: 4290638633503910080
+    second: defesa_megacanhao_laser_spritesheet_7
+  - first:
+      213: 1805751446075396140
+    second: defesa_megacanhao_laser_spritesheet_8
+  - first:
+      213: 4967925008977970019
+    second: defesa_megacanhao_laser_spritesheet_9
+  - first:
+      213: 4556852249836436558
+    second: defesa_megacanhao_laser_spritesheet_10
+  - first:
+      213: -2912024402374265697
+    second: defesa_megacanhao_laser_spritesheet_11
+  - first:
+      213: 7809112788340123494
+    second: defesa_megacanhao_laser_spritesheet_12
+  - first:
+      213: 4828051726357372190
+    second: defesa_megacanhao_laser_spritesheet_13
+  - first:
+      213: -3972528127054402832
+    second: defesa_megacanhao_laser_spritesheet_14
+  - first:
+      213: -3147293591973060240
+    second: defesa_megacanhao_laser_spritesheet_15
+  - first:
+      213: 7277743939624385397
+    second: defesa_megacanhao_laser_spritesheet_16
+  - first:
+      213: 4709820301855965341
+    second: defesa_megacanhao_laser_spritesheet_17
+  - first:
+      213: -6491463799786936122
+    second: defesa_megacanhao_laser_spritesheet_18
+  - first:
+      213: -8739155838222743291
+    second: defesa_megacanhao_laser_spritesheet_19
+  - first:
+      213: -6475100686336076731
+    second: defesa_megacanhao_laser_spritesheet_20
+  - first:
+      213: 7764639269585878545
+    second: defesa_megacanhao_laser_spritesheet_21
+  - first:
+      213: -4242012207802754066
+    second: defesa_megacanhao_laser_spritesheet_22
+  - first:
+      213: -6315666951468573338
+    second: defesa_megacanhao_laser_spritesheet_23
+  - first:
+      213: -6714330189176079054
+    second: defesa_megacanhao_laser_spritesheet_24
+  - first:
+      213: -6265339546931735705
+    second: defesa_megacanhao_laser_spritesheet_25
+  - first:
+      213: 7310274028864129851
+    second: defesa_megacanhao_laser_spritesheet_26
+  - first:
+      213: -5979637068131652206
+    second: defesa_megacanhao_laser_spritesheet_27
+  - first:
+      213: -2726301253820497914
+    second: defesa_megacanhao_laser_spritesheet_28
+  - first:
+      213: 2270874568994922387
+    second: defesa_megacanhao_laser_spritesheet_29
+  - first:
+      213: 3730363971149512775
+    second: defesa_megacanhao_laser_spritesheet_30
+  - first:
+      213: -7877110596939025796
+    second: defesa_megacanhao_laser_spritesheet_31
+  - first:
+      213: 5774318356602454232
+    second: defesa_megacanhao_laser_spritesheet_32
+  - first:
+      213: -1863355488695378792
+    second: defesa_megacanhao_laser_spritesheet_33
+  - first:
+      213: -4801516676646113183
+    second: defesa_megacanhao_laser_spritesheet_34
+  - first:
+      213: -3584299726449423206
+    second: defesa_megacanhao_laser_spritesheet_35
+  - first:
+      213: 3881661635252695021
+    second: defesa_megacanhao_laser_spritesheet_36
+  - first:
+      213: 6086347489647464392
+    second: defesa_megacanhao_laser_spritesheet_37
+  - first:
+      213: 853224379585091626
+    second: defesa_megacanhao_laser_spritesheet_38
+  - first:
+      213: 8223407420324857348
+    second: defesa_megacanhao_laser_spritesheet_39
+  - first:
+      213: 4480703985929084626
+    second: defesa_megacanhao_laser_spritesheet_40
+  - first:
+      213: -101982323445047413
+    second: defesa_megacanhao_laser_spritesheet_41
+  - first:
+      213: 1555426298971001526
+    second: defesa_megacanhao_laser_spritesheet_42
+  - first:
+      213: -4213060655551328535
+    second: defesa_megacanhao_laser_spritesheet_43
+  - first:
+      213: -2806904973323589204
+    second: defesa_megacanhao_laser_spritesheet_44
+  - first:
+      213: 2098973720044197561
+    second: defesa_megacanhao_laser_spritesheet_45
+  - first:
+      213: -4664172461977135844
+    second: defesa_megacanhao_laser_spritesheet_46
+  - first:
+      213: -492462169662961937
+    second: defesa_megacanhao_laser_spritesheet_47
+  - first:
+      213: -3304184887222759493
+    second: defesa_megacanhao_laser_spritesheet_48
+  - first:
+      213: -2451966739551130679
+    second: defesa_megacanhao_laser_spritesheet_49
+  - first:
+      213: 9031344917581857381
+    second: defesa_megacanhao_laser_spritesheet_50
+  - first:
+      213: 8169710443803628270
+    second: defesa_megacanhao_laser_spritesheet_51
+  - first:
+      213: 7679622822492995267
+    second: defesa_megacanhao_laser_spritesheet_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5a24defdf8dfcb0800000000000000
+      internalID: -4828545033550256645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09892d51b66a3b600800000000000000
+      internalID: 482912563916609680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fd06d6b1d8515d0800000000000000
+      internalID: -3092410420181278949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f04f8f00b571b070800000000000000
+      internalID: 8120401002161455348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce64ddc3a21e499d0800000000000000
+      internalID: -2768340299400001812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba28b4887f1e3260800000000000000
+      internalID: 7079130266756197048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c61241416e62020800000000000000
+      internalID: 2316792032240167978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c86199ba196b8b30800000000000000
+      internalID: 4290638633503910080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20d8f77f515f0910800000000000000
+      internalID: 1805751446075396140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36349e6797d91f440800000000000000
+      internalID: 4967925008977970019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4cb07d5af03d3f30800000000000000
+      internalID: 4556852249836436558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94763f0c396697d0800000000000000
+      internalID: -2912024402374265697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66729ffd4ba8f5c60800000000000000
+      internalID: 7809112788340123494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d1eba077fa00340800000000000000
+      internalID: 4828051726357372190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0faacae37bebed8c0800000000000000
+      internalID: -3972528127054402832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 071259637219254d0800000000000000
+      internalID: -3147293591973060240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b309fcd8dbff460800000000000000
+      internalID: 7277743939624385397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d904c006c94ac5140800000000000000
+      internalID: 4709820301855965341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c8646d3110b9e5a0800000000000000
+      internalID: -6491463799786936122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509c3f1311848b680800000000000000
+      internalID: -8739155838222743291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544dc0a7b32d326a0800000000000000
+      internalID: -6475100686336076731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ef6b0e64a81cb60800000000000000
+      internalID: 7764639269585878545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eebdb054f585125c0800000000000000
+      internalID: -4242012207802754066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d9a069e5e3a58a0800000000000000
+      internalID: -6315666951468573338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_24
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d7a795448e1d2a0800000000000000
+      internalID: -6714330189176079054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_25
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7635de390ea0d09a0800000000000000
+      internalID: -6265339546931735705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3bc53d6f7f437560800000000000000
+      internalID: 7310274028864129851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_27
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d214c94cf040da0800000000000000
+      internalID: -5979637068131652206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_28
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600c357447b3a2ad0800000000000000
+      internalID: -2726301253820497914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_29
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f196e8364c38f10800000000000000
+      internalID: 2270874568994922387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_30
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7404847744ae4c330800000000000000
+      internalID: 3730363971149512775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_31
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72fbf495a1eea290800000000000000
+      internalID: -7877110596939025796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_32
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d08e41a3ff722050800000000000000
+      internalID: 5774318356602454232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c99063e080426e0800000000000000
+      internalID: -1863355488695378792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_34
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160f469a5069d5db0800000000000000
+      internalID: -4801516676646113183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_35
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9cc374a362024ec0800000000000000
+      internalID: -3584299726449423206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_36
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: defaf7bf0be6ed530800000000000000
+      internalID: 3881661635252695021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf07048bcc077450800000000000000
+      internalID: 6086347489647464392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_38
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a285fda7d0347db00800000000000000
+      internalID: 853224379585091626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_39
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40646c3ba796f1270800000000000000
+      internalID: 8223407420324857348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_40
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dedaf01988ae2e30800000000000000
+      internalID: 4480703985929084626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_41
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f50bdfd9fa59ef0800000000000000
+      internalID: -101982323445047413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_42
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b297785afbf59510800000000000000
+      internalID: 1555426298971001526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_43
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee40b0d7a33885c0800000000000000
+      internalID: -4213060655551328535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_megacanhao_laser_spritesheet_44
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca925c26ccedb09d0800000000000000
+      internalID: -2806904973323589204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 00cd07ba1cd0d3947ab81b6a1e1ded9d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      defesa_megacanhao_laser_spritesheet_0: -4828545033550256645
+      defesa_megacanhao_laser_spritesheet_1: 482912563916609680
+      defesa_megacanhao_laser_spritesheet_10: 4556852249836436558
+      defesa_megacanhao_laser_spritesheet_11: -2912024402374265697
+      defesa_megacanhao_laser_spritesheet_12: 7809112788340123494
+      defesa_megacanhao_laser_spritesheet_13: 4828051726357372190
+      defesa_megacanhao_laser_spritesheet_14: -3972528127054402832
+      defesa_megacanhao_laser_spritesheet_15: -3147293591973060240
+      defesa_megacanhao_laser_spritesheet_16: 7277743939624385397
+      defesa_megacanhao_laser_spritesheet_17: 4709820301855965341
+      defesa_megacanhao_laser_spritesheet_18: -6491463799786936122
+      defesa_megacanhao_laser_spritesheet_19: -8739155838222743291
+      defesa_megacanhao_laser_spritesheet_2: -3092410420181278949
+      defesa_megacanhao_laser_spritesheet_20: -6475100686336076731
+      defesa_megacanhao_laser_spritesheet_21: 7764639269585878545
+      defesa_megacanhao_laser_spritesheet_22: -4242012207802754066
+      defesa_megacanhao_laser_spritesheet_23: -6315666951468573338
+      defesa_megacanhao_laser_spritesheet_24: -6714330189176079054
+      defesa_megacanhao_laser_spritesheet_25: -6265339546931735705
+      defesa_megacanhao_laser_spritesheet_26: 7310274028864129851
+      defesa_megacanhao_laser_spritesheet_27: -5979637068131652206
+      defesa_megacanhao_laser_spritesheet_28: -2726301253820497914
+      defesa_megacanhao_laser_spritesheet_29: 2270874568994922387
+      defesa_megacanhao_laser_spritesheet_3: 8120401002161455348
+      defesa_megacanhao_laser_spritesheet_30: 3730363971149512775
+      defesa_megacanhao_laser_spritesheet_31: -7877110596939025796
+      defesa_megacanhao_laser_spritesheet_32: 5774318356602454232
+      defesa_megacanhao_laser_spritesheet_33: -1863355488695378792
+      defesa_megacanhao_laser_spritesheet_34: -4801516676646113183
+      defesa_megacanhao_laser_spritesheet_35: -3584299726449423206
+      defesa_megacanhao_laser_spritesheet_36: 3881661635252695021
+      defesa_megacanhao_laser_spritesheet_37: 6086347489647464392
+      defesa_megacanhao_laser_spritesheet_38: 853224379585091626
+      defesa_megacanhao_laser_spritesheet_39: 8223407420324857348
+      defesa_megacanhao_laser_spritesheet_4: -2768340299400001812
+      defesa_megacanhao_laser_spritesheet_40: 4480703985929084626
+      defesa_megacanhao_laser_spritesheet_41: -101982323445047413
+      defesa_megacanhao_laser_spritesheet_42: 1555426298971001526
+      defesa_megacanhao_laser_spritesheet_43: -4213060655551328535
+      defesa_megacanhao_laser_spritesheet_44: -2806904973323589204
+      defesa_megacanhao_laser_spritesheet_5: 7079130266756197048
+      defesa_megacanhao_laser_spritesheet_6: 2316792032240167978
+      defesa_megacanhao_laser_spritesheet_7: 4290638633503910080
+      defesa_megacanhao_laser_spritesheet_8: 1805751446075396140
+      defesa_megacanhao_laser_spritesheet_9: 4967925008977970019
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

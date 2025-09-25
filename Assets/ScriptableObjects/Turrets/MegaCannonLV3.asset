@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53ba13bb97befba4abffee964dbb6122, type: 3}
+  m_Name: MegaCannonLV3
+  m_EditorClassIdentifier: 
+  turretPrefab: {fileID: 574081096589425573, guid: a251e325c1929384f8567f27c7d133d3, type: 3}
+  turretIcon: {fileID: 3719222695904393440, guid: 413a1ffab450ec6459d47e233e2abd1c, type: 3}
+  turretName: Mega-Cannon
+  turretDescription: Deals +30 damage to enemies within a small radius
+  turretLevel: 3
+  turretHp: 100
+  turretDamage: 250
+  turretDefense: 0
+  turretAttackSpeed: 1.6
+  turretRange: 6
+  turretCost: 55
+  unlockWave: 201
+  turretType: 1

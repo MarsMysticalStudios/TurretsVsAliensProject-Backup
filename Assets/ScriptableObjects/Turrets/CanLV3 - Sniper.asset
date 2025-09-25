@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53ba13bb97befba4abffee964dbb6122, type: 3}
+  m_Name: CanLV3 - Sniper
+  m_EditorClassIdentifier: 
+  turretPrefab: {fileID: 6249214716599946612, guid: 1ca759cf7e9058b4195ea5861cd69b04, type: 3}
+  turretIcon: {fileID: -7335193454292574216, guid: 6c4c3daec45bcad4c9b49866a12895af, type: 3}
+  turretName: Sniper Cannon
+  turretDescription: A powerful Cannon-lv3 variant. Sniper-Cannon able to hit a distant
+    target with extreme precision.
+  turretLevel: 3
+  turretHp: 80
+  turretDamage: 240
+  turretDefense: 0
+  turretAttackSpeed: 2
+  turretRange: 14.5
+  turretCost: 40
+  unlockWave: 201
+  turretType: 2

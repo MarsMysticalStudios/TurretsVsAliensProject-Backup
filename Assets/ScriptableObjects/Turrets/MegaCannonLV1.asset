@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53ba13bb97befba4abffee964dbb6122, type: 3}
+  m_Name: MegaCannonLV1
+  m_EditorClassIdentifier: 
+  turretPrefab: {fileID: 1821983383337926473, guid: 79f3fb392c39f8a4ebcf477f335df78b, type: 3}
+  turretIcon: {fileID: -3660120254226768854, guid: e7786ffbfd7d2c9478e37d834237c8bc, type: 3}
+  turretName: Mega-Cannon
+  turretDescription: A robust mega-cannon for heavy firepower
+  turretLevel: 1
+  turretHp: 85
+  turretDamage: 130
+  turretDefense: 0
+  turretAttackSpeed: 2
+  turretRange: 5
+  turretCost: 25
+  unlockWave: 0
+  turretType: 0

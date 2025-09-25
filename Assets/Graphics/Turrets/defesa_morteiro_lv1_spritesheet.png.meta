@@ -1,0 +1,1390 @@
+fileFormatVersion: 2
+guid: d238706e4746ae148b7f4fdc082346f9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1396322123339123418
+    second: defesa_morteiro_lv1_spritesheet_0
+  - first:
+      213: 8427983078467575499
+    second: defesa_morteiro_lv1_spritesheet_1
+  - first:
+      213: -7014814668551605369
+    second: defesa_morteiro_lv1_spritesheet_2
+  - first:
+      213: -5471290738311355949
+    second: defesa_morteiro_lv1_spritesheet_3
+  - first:
+      213: 5271234207836407562
+    second: defesa_morteiro_lv1_spritesheet_4
+  - first:
+      213: 3097665243111838943
+    second: defesa_morteiro_lv1_spritesheet_5
+  - first:
+      213: -6413989627934918567
+    second: defesa_morteiro_lv1_spritesheet_6
+  - first:
+      213: 7889755044877734897
+    second: defesa_morteiro_lv1_spritesheet_7
+  - first:
+      213: -8205648634172279295
+    second: defesa_morteiro_lv1_spritesheet_8
+  - first:
+      213: 8036983223961861866
+    second: defesa_morteiro_lv1_spritesheet_9
+  - first:
+      213: -4663393353619112829
+    second: defesa_morteiro_lv1_spritesheet_10
+  - first:
+      213: -4534902991346255297
+    second: defesa_morteiro_lv1_spritesheet_11
+  - first:
+      213: -3182411303666235500
+    second: defesa_morteiro_lv1_spritesheet_12
+  - first:
+      213: 8487991635627003783
+    second: defesa_morteiro_lv1_spritesheet_13
+  - first:
+      213: -3632615693549271690
+    second: defesa_morteiro_lv1_spritesheet_14
+  - first:
+      213: -201404079809459526
+    second: defesa_morteiro_lv1_spritesheet_15
+  - first:
+      213: 3094811036255164454
+    second: defesa_morteiro_lv1_spritesheet_16
+  - first:
+      213: -7904239463162651659
+    second: defesa_morteiro_lv1_spritesheet_17
+  - first:
+      213: -7476803751543849942
+    second: defesa_morteiro_lv1_spritesheet_18
+  - first:
+      213: 333181641772163033
+    second: defesa_morteiro_lv1_spritesheet_19
+  - first:
+      213: -6530883322686045506
+    second: defesa_morteiro_lv1_spritesheet_20
+  - first:
+      213: -1649108495492869947
+    second: defesa_morteiro_lv1_spritesheet_21
+  - first:
+      213: -3145706016342257829
+    second: defesa_morteiro_lv1_spritesheet_22
+  - first:
+      213: 4889579316653593014
+    second: defesa_morteiro_lv1_spritesheet_23
+  - first:
+      213: -5726597594761962495
+    second: defesa_morteiro_lv1_spritesheet_24
+  - first:
+      213: -7226188686245435983
+    second: defesa_morteiro_lv1_spritesheet_25
+  - first:
+      213: 6984422803889566431
+    second: defesa_morteiro_lv1_spritesheet_26
+  - first:
+      213: -5420782619108989491
+    second: defesa_morteiro_lv1_spritesheet_27
+  - first:
+      213: -2280502387550150408
+    second: defesa_morteiro_lv1_spritesheet_28
+  - first:
+      213: -4725423025056747456
+    second: defesa_morteiro_lv1_spritesheet_29
+  - first:
+      213: 2372677510078825903
+    second: defesa_morteiro_lv1_spritesheet_30
+  - first:
+      213: 5649864704433788891
+    second: defesa_morteiro_lv1_spritesheet_31
+  - first:
+      213: -9068690821032507412
+    second: defesa_morteiro_lv1_spritesheet_32
+  - first:
+      213: 4865907271834046259
+    second: defesa_morteiro_lv1_spritesheet_33
+  - first:
+      213: 7170870448443801458
+    second: defesa_morteiro_lv1_spritesheet_34
+  - first:
+      213: -1816063009240523343
+    second: defesa_morteiro_lv1_spritesheet_35
+  - first:
+      213: 8199209129195976150
+    second: defesa_morteiro_lv1_spritesheet_36
+  - first:
+      213: 4243256318864186036
+    second: defesa_morteiro_lv1_spritesheet_37
+  - first:
+      213: 4021240765440648144
+    second: defesa_morteiro_lv1_spritesheet_38
+  - first:
+      213: -7480532609249573166
+    second: defesa_morteiro_lv1_spritesheet_39
+  - first:
+      213: 3561104825222252030
+    second: defesa_morteiro_lv1_spritesheet_40
+  - first:
+      213: -6372601433366742467
+    second: defesa_morteiro_lv1_spritesheet_41
+  - first:
+      213: -4136124742012936403
+    second: defesa_morteiro_lv1_spritesheet_42
+  - first:
+      213: -1617125510913890754
+    second: defesa_morteiro_lv1_spritesheet_43
+  - first:
+      213: 336140546542617239
+    second: defesa_morteiro_lv1_spritesheet_44
+  - first:
+      213: 583401822933684440
+    second: defesa_morteiro_lv1_spritesheet_45
+  - first:
+      213: -8358588571819566360
+    second: defesa_morteiro_lv1_spritesheet_46
+  - first:
+      213: 2617910241358097721
+    second: defesa_morteiro_lv1_spritesheet_47
+  - first:
+      213: 1093764227701086200
+    second: defesa_morteiro_lv1_spritesheet_48
+  - first:
+      213: 7737989801117600731
+    second: defesa_morteiro_lv1_spritesheet_49
+  - first:
+      213: 8876024837719948498
+    second: defesa_morteiro_lv1_spritesheet_50
+  - first:
+      213: -443098012359863637
+    second: defesa_morteiro_lv1_spritesheet_51
+  - first:
+      213: -310498160189849116
+    second: defesa_morteiro_lv1_spritesheet_52
+  - first:
+      213: -1030446544103830085
+    second: defesa_morteiro_lv1_spritesheet_53
+  - first:
+      213: 1038731649828684661
+    second: defesa_morteiro_lv1_spritesheet_54
+  - first:
+      213: 9111837621736970339
+    second: defesa_morteiro_lv1_spritesheet_55
+  - first:
+      213: 4285274032410285258
+    second: defesa_morteiro_lv1_spritesheet_56
+  - first:
+      213: 3932604492223247132
+    second: defesa_morteiro_lv1_spritesheet_57
+  - first:
+      213: 2102138161056197826
+    second: defesa_morteiro_lv1_spritesheet_58
+  - first:
+      213: 1848301849639726680
+    second: defesa_morteiro_lv1_spritesheet_59
+  - first:
+      213: 4226590823134476999
+    second: defesa_morteiro_lv1_spritesheet_60
+  - first:
+      213: 6341668630564170916
+    second: defesa_morteiro_lv1_spritesheet_61
+  - first:
+      213: -7176707652567910029
+    second: defesa_morteiro_lv1_spritesheet_62
+  - first:
+      213: -3827532980341754215
+    second: defesa_morteiro_lv1_spritesheet_63
+  - first:
+      213: -3569966465454278432
+    second: defesa_morteiro_lv1_spritesheet_64
+  - first:
+      213: 5539325787813092109
+    second: defesa_morteiro_lv1_spritesheet_65
+  - first:
+      213: 8610298207915805987
+    second: defesa_morteiro_lv1_spritesheet_66
+  - first:
+      213: 1028137858710626928
+    second: defesa_morteiro_lv1_spritesheet_67
+  - first:
+      213: 4677035111365937036
+    second: defesa_morteiro_lv1_spritesheet_68
+  - first:
+      213: 7330972693023551518
+    second: defesa_morteiro_lv1_spritesheet_69
+  - first:
+      213: 2406428385161833090
+    second: defesa_morteiro_lv1_spritesheet_70
+  - first:
+      213: -3345844940153549044
+    second: defesa_morteiro_lv1_spritesheet_71
+  - first:
+      213: 1923506633465700944
+    second: defesa_morteiro_lv1_spritesheet_72
+  - first:
+      213: 6547676120846578622
+    second: defesa_morteiro_lv1_spritesheet_73
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adac5a9b29bb06310800000000000000
+      internalID: 1396322123339123418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce101dd4f536f470800000000000000
+      internalID: 8427983078467575499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78338cb993f56ae90800000000000000
+      internalID: -7014814668551605369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d12118cf021214b0800000000000000
+      internalID: -5471290738311355949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a070af5759f272940800000000000000
+      internalID: 5271234207836407562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd451c0602e1dfa20800000000000000
+      internalID: 3097665243111838943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95836e98a6eecf6a0800000000000000
+      internalID: -6413989627934918567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f398ce596a0e7d60800000000000000
+      internalID: 7889755044877734897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106fd78ea0eaf1e80800000000000000
+      internalID: -8205648634172279295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee350219a9198f60800000000000000
+      internalID: 8036983223961861866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c7d9dd37c484fb0800000000000000
+      internalID: -4663393353619112829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a33fd91c9c011c0800000000000000
+      internalID: -4534902991346255297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49749cbc7cdc5d3d0800000000000000
+      internalID: -3182411303666235500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78fc80adb676bc570800000000000000
+      internalID: 8487991635627003783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6758c7ce54b569dc0800000000000000
+      internalID: -3632615693549271690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba84a67e08743df0800000000000000
+      internalID: -201404079809459526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62892fe8d3af2fa20800000000000000
+      internalID: 3094811036255164454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fbd09236108e4290800000000000000
+      internalID: -7904239463162651659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2cbbed0a9e0d3890800000000000000
+      internalID: -7476803751543849942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dfd28b10f2bf9400800000000000000
+      internalID: 333181641772163033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb286c95834ad55a0800000000000000
+      internalID: -6530883322686045506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0911a8f803d19e0800000000000000
+      internalID: -1649108495492869947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f4c187b053854d0800000000000000
+      internalID: -3145706016342257829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b11c3e7b764bd340800000000000000
+      internalID: 4889579316653593014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_24
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c5b9014d90780b0800000000000000
+      internalID: -5726597594761962495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_25
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5e4640dab67bb90800000000000000
+      internalID: -7226188686245435983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2b9faf887ade060800000000000000
+      internalID: 6984422803889566431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_27
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc5a56fade285c4b0800000000000000
+      internalID: -5420782619108989491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_28
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0a4a049270a50e0800000000000000
+      internalID: -2280502387550150408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_29
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0407a0a8bcceb6eb0800000000000000
+      internalID: -4725423025056747456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_30
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa58ecadf917de020800000000000000
+      internalID: 2372677510078825903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_31
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd71bc0b30a586e40800000000000000
+      internalID: 5649864704433788891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_32
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7038a0fb9852280800000000000000
+      internalID: -9068690821032507412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f88af02ec278340800000000000000
+      internalID: 4865907271834046259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_34
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27fb6d11eac048360800000000000000
+      internalID: 7170870448443801458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_35
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bddd74a05c0cc6e0800000000000000
+      internalID: -1816063009240523343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_36
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5bdd0034179c170800000000000000
+      internalID: 8199209129195976150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bad4d8e32313ea30800000000000000
+      internalID: 4243256318864186036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_38
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3e864bb215ec730800000000000000
+      internalID: 4021240765440648144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_39
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d604f6b93fcf2890800000000000000
+      internalID: -7480532609249573166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_40
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef54d4398f59b6130800000000000000
+      internalID: 3561104825222252030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_41
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ab70582c8ff87a0800000000000000
+      internalID: -6372601433366742467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_42
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f5d9516788996c0800000000000000
+      internalID: -4136124742012936403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_morteiro_lv1_spritesheet_43
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3661cc6ae0de89e0800000000000000
+      internalID: -1617125510913890754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 37acc4d887e4c78429d784a6056eaa07
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      defesa_morteiro_lv1_spritesheet_0: 1396322123339123418
+      defesa_morteiro_lv1_spritesheet_1: 8427983078467575499
+      defesa_morteiro_lv1_spritesheet_10: -4663393353619112829
+      defesa_morteiro_lv1_spritesheet_11: -4534902991346255297
+      defesa_morteiro_lv1_spritesheet_12: -3182411303666235500
+      defesa_morteiro_lv1_spritesheet_13: 8487991635627003783
+      defesa_morteiro_lv1_spritesheet_14: -3632615693549271690
+      defesa_morteiro_lv1_spritesheet_15: -201404079809459526
+      defesa_morteiro_lv1_spritesheet_16: 3094811036255164454
+      defesa_morteiro_lv1_spritesheet_17: -7904239463162651659
+      defesa_morteiro_lv1_spritesheet_18: -7476803751543849942
+      defesa_morteiro_lv1_spritesheet_19: 333181641772163033
+      defesa_morteiro_lv1_spritesheet_2: -7014814668551605369
+      defesa_morteiro_lv1_spritesheet_20: -6530883322686045506
+      defesa_morteiro_lv1_spritesheet_21: -1649108495492869947
+      defesa_morteiro_lv1_spritesheet_22: -3145706016342257829
+      defesa_morteiro_lv1_spritesheet_23: 4889579316653593014
+      defesa_morteiro_lv1_spritesheet_24: -5726597594761962495
+      defesa_morteiro_lv1_spritesheet_25: -7226188686245435983
+      defesa_morteiro_lv1_spritesheet_26: 6984422803889566431
+      defesa_morteiro_lv1_spritesheet_27: -5420782619108989491
+      defesa_morteiro_lv1_spritesheet_28: -2280502387550150408
+      defesa_morteiro_lv1_spritesheet_29: -4725423025056747456
+      defesa_morteiro_lv1_spritesheet_3: -5471290738311355949
+      defesa_morteiro_lv1_spritesheet_30: 2372677510078825903
+      defesa_morteiro_lv1_spritesheet_31: 5649864704433788891
+      defesa_morteiro_lv1_spritesheet_32: -9068690821032507412
+      defesa_morteiro_lv1_spritesheet_33: 4865907271834046259
+      defesa_morteiro_lv1_spritesheet_34: 7170870448443801458
+      defesa_morteiro_lv1_spritesheet_35: -1816063009240523343
+      defesa_morteiro_lv1_spritesheet_36: 8199209129195976150
+      defesa_morteiro_lv1_spritesheet_37: 4243256318864186036
+      defesa_morteiro_lv1_spritesheet_38: 4021240765440648144
+      defesa_morteiro_lv1_spritesheet_39: -7480532609249573166
+      defesa_morteiro_lv1_spritesheet_4: 5271234207836407562
+      defesa_morteiro_lv1_spritesheet_40: 3561104825222252030
+      defesa_morteiro_lv1_spritesheet_41: -6372601433366742467
+      defesa_morteiro_lv1_spritesheet_42: -4136124742012936403
+      defesa_morteiro_lv1_spritesheet_43: -1617125510913890754
+      defesa_morteiro_lv1_spritesheet_5: 3097665243111838943
+      defesa_morteiro_lv1_spritesheet_6: -6413989627934918567
+      defesa_morteiro_lv1_spritesheet_7: 7889755044877734897
+      defesa_morteiro_lv1_spritesheet_8: -8205648634172279295
+      defesa_morteiro_lv1_spritesheet_9: 8036983223961861866
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

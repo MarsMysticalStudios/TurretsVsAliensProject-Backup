@@ -1,0 +1,1214 @@
+fileFormatVersion: 2
+guid: f43f1f32e34af8340a884dc67f0012d5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3206070567162674685
+    second: defesa_canhao_sniper_spritesheet_0
+  - first:
+      213: -9166023092414310222
+    second: defesa_canhao_sniper_spritesheet_1
+  - first:
+      213: -2146017396828429876
+    second: defesa_canhao_sniper_spritesheet_2
+  - first:
+      213: 142358843943478850
+    second: defesa_canhao_sniper_spritesheet_3
+  - first:
+      213: -3234854539230946038
+    second: defesa_canhao_sniper_spritesheet_4
+  - first:
+      213: -4146210344622881866
+    second: defesa_canhao_sniper_spritesheet_5
+  - first:
+      213: 3782193048986997308
+    second: defesa_canhao_sniper_spritesheet_6
+  - first:
+      213: -8338625698873513069
+    second: defesa_canhao_sniper_spritesheet_7
+  - first:
+      213: 3403462109275984552
+    second: defesa_canhao_sniper_spritesheet_8
+  - first:
+      213: 4772779454117521485
+    second: defesa_canhao_sniper_spritesheet_9
+  - first:
+      213: -3747432797383442003
+    second: defesa_canhao_sniper_spritesheet_10
+  - first:
+      213: 6324678299110554571
+    second: defesa_canhao_sniper_spritesheet_11
+  - first:
+      213: -510309903223862836
+    second: defesa_canhao_sniper_spritesheet_12
+  - first:
+      213: -3348862082164491018
+    second: defesa_canhao_sniper_spritesheet_13
+  - first:
+      213: 3951177873859464783
+    second: defesa_canhao_sniper_spritesheet_14
+  - first:
+      213: -1710620215198417009
+    second: defesa_canhao_sniper_spritesheet_15
+  - first:
+      213: -5901614579159469656
+    second: defesa_canhao_sniper_spritesheet_16
+  - first:
+      213: -3843515085574796221
+    second: defesa_canhao_sniper_spritesheet_17
+  - first:
+      213: -7342680732184147127
+    second: defesa_canhao_sniper_spritesheet_18
+  - first:
+      213: 2667428474869287513
+    second: defesa_canhao_sniper_spritesheet_19
+  - first:
+      213: -1524053208672724953
+    second: defesa_canhao_sniper_spritesheet_20
+  - first:
+      213: -6351673065886648148
+    second: defesa_canhao_sniper_spritesheet_21
+  - first:
+      213: -2992657295364549740
+    second: defesa_canhao_sniper_spritesheet_22
+  - first:
+      213: 241525248633423757
+    second: defesa_canhao_sniper_spritesheet_23
+  - first:
+      213: 2243605872286479285
+    second: defesa_canhao_sniper_spritesheet_24
+  - first:
+      213: 1592775505830331118
+    second: defesa_canhao_sniper_spritesheet_25
+  - first:
+      213: 7374254957454066183
+    second: defesa_canhao_sniper_spritesheet_26
+  - first:
+      213: 8734840285360096505
+    second: defesa_canhao_sniper_spritesheet_27
+  - first:
+      213: -8510723577937823753
+    second: defesa_canhao_sniper_spritesheet_28
+  - first:
+      213: 5170387236733201466
+    second: defesa_canhao_sniper_spritesheet_29
+  - first:
+      213: -8861140252684191584
+    second: defesa_canhao_sniper_spritesheet_30
+  - first:
+      213: -302126465673797910
+    second: defesa_canhao_sniper_spritesheet_31
+  - first:
+      213: -5159088840261649188
+    second: defesa_canhao_sniper_spritesheet_32
+  - first:
+      213: 7679533088632581570
+    second: defesa_canhao_sniper_spritesheet_33
+  - first:
+      213: 3529689858677883448
+    second: defesa_canhao_sniper_spritesheet_34
+  - first:
+      213: 1969859401838722300
+    second: defesa_canhao_sniper_spritesheet_35
+  - first:
+      213: -2995567785240210936
+    second: defesa_canhao_sniper_spritesheet_36
+  - first:
+      213: -5804234964633804761
+    second: defesa_canhao_sniper_spritesheet_37
+  - first:
+      213: -7979082163080743345
+    second: defesa_canhao_sniper_spritesheet_38
+  - first:
+      213: -697549632450487680
+    second: defesa_canhao_sniper_spritesheet_39
+  - first:
+      213: -356997931983243626
+    second: defesa_canhao_sniper_spritesheet_40
+  - first:
+      213: 5660281490970707444
+    second: defesa_canhao_sniper_spritesheet_41
+  - first:
+      213: -1599423020144283349
+    second: defesa_canhao_sniper_spritesheet_42
+  - first:
+      213: 4344992958187622158
+    second: defesa_canhao_sniper_spritesheet_43
+  - first:
+      213: 5367889973184624427
+    second: defesa_canhao_sniper_spritesheet_44
+  - first:
+      213: -4109726317537398599
+    second: defesa_canhao_sniper_spritesheet_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfdf090c1304e7c20800000000000000
+      internalID: 3206070567162674685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b81e95af8ebbc080800000000000000
+      internalID: -9166023092414310222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1ab343c80d732e0800000000000000
+      internalID: -2146017396828429876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246e2e34d92c9f100800000000000000
+      internalID: 142358843943478850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d54118fec7b13d0800000000000000
+      internalID: -3234854539230946038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b304bcb8a3b576c0800000000000000
+      internalID: -4146210344622881866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3252d40a8c0d7430800000000000000
+      internalID: 3782193048986997308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b63b75b10474c80800000000000000
+      internalID: -8338625698873513069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a295ed81c68b3f20800000000000000
+      internalID: 3403462109275984552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4825f150a15c3240800000000000000
+      internalID: 4772779454117521485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da1cf4cb9b17efbc0800000000000000
+      internalID: -3747432797383442003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb3b194765c5c750800000000000000
+      internalID: 6324678299110554571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc94af4c8d30be8f0800000000000000
+      internalID: -510309903223862836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc7fc6eda37681d0800000000000000
+      internalID: -3348862082164491018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ec6cf875765d630800000000000000
+      internalID: 3951177873859464783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ffe7f3af7a248e0800000000000000
+      internalID: -1710620215198417009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1feefeec0491ea0800000000000000
+      internalID: -5901614579159469656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c857bb46719aac0800000000000000
+      internalID: -3843515085574796221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b0f0bf6ce891a90800000000000000
+      internalID: -7342680732184147127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a8854b01c940520800000000000000
+      internalID: 2667428474869287513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72894467ea979dae0800000000000000
+      internalID: -1524053208672724953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8f86acff25ad7a0800000000000000
+      internalID: -6351673065886648148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493905fab02f776d0800000000000000
+      internalID: -2992657295364549740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8745191fe11a5300800000000000000
+      internalID: 241525248633423757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_24
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3bd9957a3e22f10800000000000000
+      internalID: 2243605872286479285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_25
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2c5f732ecaa1610800000000000000
+      internalID: 1592775505830331118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_26
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702863630dd965660800000000000000
+      internalID: 7374254957454066183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_27
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f409aad5f2683970800000000000000
+      internalID: 8734840285360096505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_28
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f779736ff5d3e980800000000000000
+      internalID: -8510723577937823753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_29
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c22b44cc7e0c740800000000000000
+      internalID: 5170387236733201466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8f7d573e7e60580800000000000000
+      internalID: -8861140252684191584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_31
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeed4488491aecbf0800000000000000
+      internalID: -302126465673797910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_32
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdcb587a80c3768b0800000000000000
+      internalID: -5159088840261649188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cdadccf7ae239a60800000000000000
+      internalID: 7679533088632581570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_34
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8324bc1b93afbf030800000000000000
+      internalID: 3529689858677883448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_35
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc7f0070b8565b10800000000000000
+      internalID: 1969859401838722300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_36
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802572478fa9d66d0800000000000000
+      internalID: -2995567785240210936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_37
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 720a9144d07337fa0800000000000000
+      internalID: -5804234964633804761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_38
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46bae33c0b944190800000000000000
+      internalID: -7979082163080743345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_sniper_spritesheet_39
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a95981e4ec156f0800000000000000
+      internalID: -697549632450487680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b6f96ddda16f103409a15408993310a0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      defesa_canhao_sniper_spritesheet_0: 3206070567162674685
+      defesa_canhao_sniper_spritesheet_1: -9166023092414310222
+      defesa_canhao_sniper_spritesheet_10: -3747432797383442003
+      defesa_canhao_sniper_spritesheet_11: 6324678299110554571
+      defesa_canhao_sniper_spritesheet_12: -510309903223862836
+      defesa_canhao_sniper_spritesheet_13: -3348862082164491018
+      defesa_canhao_sniper_spritesheet_14: 3951177873859464783
+      defesa_canhao_sniper_spritesheet_15: -1710620215198417009
+      defesa_canhao_sniper_spritesheet_16: -5901614579159469656
+      defesa_canhao_sniper_spritesheet_17: -3843515085574796221
+      defesa_canhao_sniper_spritesheet_18: -7342680732184147127
+      defesa_canhao_sniper_spritesheet_19: 2667428474869287513
+      defesa_canhao_sniper_spritesheet_2: -2146017396828429876
+      defesa_canhao_sniper_spritesheet_20: -1524053208672724953
+      defesa_canhao_sniper_spritesheet_21: -6351673065886648148
+      defesa_canhao_sniper_spritesheet_22: -2992657295364549740
+      defesa_canhao_sniper_spritesheet_23: 241525248633423757
+      defesa_canhao_sniper_spritesheet_24: 2243605872286479285
+      defesa_canhao_sniper_spritesheet_25: 1592775505830331118
+      defesa_canhao_sniper_spritesheet_26: 7374254957454066183
+      defesa_canhao_sniper_spritesheet_27: 8734840285360096505
+      defesa_canhao_sniper_spritesheet_28: -8510723577937823753
+      defesa_canhao_sniper_spritesheet_29: 5170387236733201466
+      defesa_canhao_sniper_spritesheet_3: 142358843943478850
+      defesa_canhao_sniper_spritesheet_30: -8861140252684191584
+      defesa_canhao_sniper_spritesheet_31: -302126465673797910
+      defesa_canhao_sniper_spritesheet_32: -5159088840261649188
+      defesa_canhao_sniper_spritesheet_33: 7679533088632581570
+      defesa_canhao_sniper_spritesheet_34: 3529689858677883448
+      defesa_canhao_sniper_spritesheet_35: 1969859401838722300
+      defesa_canhao_sniper_spritesheet_36: -2995567785240210936
+      defesa_canhao_sniper_spritesheet_37: -5804234964633804761
+      defesa_canhao_sniper_spritesheet_38: -7979082163080743345
+      defesa_canhao_sniper_spritesheet_39: -697549632450487680
+      defesa_canhao_sniper_spritesheet_4: -3234854539230946038
+      defesa_canhao_sniper_spritesheet_5: -4146210344622881866
+      defesa_canhao_sniper_spritesheet_6: 3782193048986997308
+      defesa_canhao_sniper_spritesheet_7: -8338625698873513069
+      defesa_canhao_sniper_spritesheet_8: 3403462109275984552
+      defesa_canhao_sniper_spritesheet_9: 4772779454117521485
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

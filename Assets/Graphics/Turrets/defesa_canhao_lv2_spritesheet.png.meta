@@ -1,0 +1,1356 @@
+fileFormatVersion: 2
+guid: 772ecaa3ee098c346a39bf520c87a4c9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6690397494845670841
+    second: defesa_canhao_lv2_spritesheet_0
+  - first:
+      213: 2732570395229549995
+    second: defesa_canhao_lv2_spritesheet_1
+  - first:
+      213: 2963070549362786061
+    second: defesa_canhao_lv2_spritesheet_2
+  - first:
+      213: 3956092721417183448
+    second: defesa_canhao_lv2_spritesheet_3
+  - first:
+      213: 7119196636535571092
+    second: defesa_canhao_lv2_spritesheet_4
+  - first:
+      213: -6830355140930585827
+    second: defesa_canhao_lv2_spritesheet_5
+  - first:
+      213: 377292071271396559
+    second: defesa_canhao_lv2_spritesheet_6
+  - first:
+      213: 9203833603402360544
+    second: defesa_canhao_lv2_spritesheet_7
+  - first:
+      213: 334768653307923974
+    second: defesa_canhao_lv2_spritesheet_8
+  - first:
+      213: -3649123788931993355
+    second: defesa_canhao_lv2_spritesheet_9
+  - first:
+      213: -4066248770564811468
+    second: defesa_canhao_lv2_spritesheet_10
+  - first:
+      213: -7268061734619790354
+    second: defesa_canhao_lv2_spritesheet_11
+  - first:
+      213: -5436177905003727019
+    second: defesa_canhao_lv2_spritesheet_12
+  - first:
+      213: 5071532363477835328
+    second: defesa_canhao_lv2_spritesheet_13
+  - first:
+      213: 9107492377230140025
+    second: defesa_canhao_lv2_spritesheet_14
+  - first:
+      213: -7108920822668607567
+    second: defesa_canhao_lv2_spritesheet_15
+  - first:
+      213: 2090680179622940568
+    second: defesa_canhao_lv2_spritesheet_16
+  - first:
+      213: 8031563870865598375
+    second: defesa_canhao_lv2_spritesheet_17
+  - first:
+      213: 3903231879333536905
+    second: defesa_canhao_lv2_spritesheet_18
+  - first:
+      213: 1747981241366880116
+    second: defesa_canhao_lv2_spritesheet_19
+  - first:
+      213: -3467584017763223315
+    second: defesa_canhao_lv2_spritesheet_20
+  - first:
+      213: 8469397259553845097
+    second: defesa_canhao_lv2_spritesheet_21
+  - first:
+      213: -4241013226072398146
+    second: defesa_canhao_lv2_spritesheet_22
+  - first:
+      213: -6415202479386885434
+    second: defesa_canhao_lv2_spritesheet_23
+  - first:
+      213: -7630606749176864980
+    second: defesa_canhao_lv2_spritesheet_24
+  - first:
+      213: 8933541418640943829
+    second: defesa_canhao_lv2_spritesheet_25
+  - first:
+      213: -3586385748784556133
+    second: defesa_canhao_lv2_spritesheet_26
+  - first:
+      213: 2629616663775395883
+    second: defesa_canhao_lv2_spritesheet_27
+  - first:
+      213: 6895043752852381915
+    second: defesa_canhao_lv2_spritesheet_28
+  - first:
+      213: 5091757682906161583
+    second: defesa_canhao_lv2_spritesheet_29
+  - first:
+      213: 6288249611944890913
+    second: defesa_canhao_lv2_spritesheet_30
+  - first:
+      213: 4045587390991413737
+    second: defesa_canhao_lv2_spritesheet_31
+  - first:
+      213: 7824569061679511937
+    second: defesa_canhao_lv2_spritesheet_32
+  - first:
+      213: -5860469398186630786
+    second: defesa_canhao_lv2_spritesheet_33
+  - first:
+      213: 1590562731343393997
+    second: defesa_canhao_lv2_spritesheet_34
+  - first:
+      213: 5652855581213283686
+    second: defesa_canhao_lv2_spritesheet_35
+  - first:
+      213: 178060715270994561
+    second: defesa_canhao_lv2_spritesheet_36
+  - first:
+      213: 6615250658771865128
+    second: defesa_canhao_lv2_spritesheet_37
+  - first:
+      213: 2603543774459426972
+    second: defesa_canhao_lv2_spritesheet_38
+  - first:
+      213: -8395939514992871356
+    second: defesa_canhao_lv2_spritesheet_39
+  - first:
+      213: 1567471001272998100
+    second: defesa_canhao_lv2_spritesheet_40
+  - first:
+      213: 2288470395226948366
+    second: defesa_canhao_lv2_spritesheet_41
+  - first:
+      213: 3686110225037718125
+    second: defesa_canhao_lv2_spritesheet_42
+  - first:
+      213: -1791882214477470036
+    second: defesa_canhao_lv2_spritesheet_43
+  - first:
+      213: 2745471160264988775
+    second: defesa_canhao_lv2_spritesheet_44
+  - first:
+      213: 2774772381471579656
+    second: defesa_canhao_lv2_spritesheet_45
+  - first:
+      213: 2745696358171829648
+    second: defesa_canhao_lv2_spritesheet_46
+  - first:
+      213: 5583662350050668593
+    second: defesa_canhao_lv2_spritesheet_47
+  - first:
+      213: 6897068311673837861
+    second: defesa_canhao_lv2_spritesheet_48
+  - first:
+      213: 6574595304609631958
+    second: defesa_canhao_lv2_spritesheet_49
+  - first:
+      213: 6717103152397662856
+    second: defesa_canhao_lv2_spritesheet_50
+  - first:
+      213: 2276065816387708616
+    second: defesa_canhao_lv2_spritesheet_51
+  - first:
+      213: -8474738936994484590
+    second: defesa_canhao_lv2_spritesheet_52
+  - first:
+      213: -5207322694711119454
+    second: defesa_canhao_lv2_spritesheet_53
+  - first:
+      213: -5225012680194233360
+    second: defesa_canhao_lv2_spritesheet_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a7f89fceee623a0800000000000000
+      internalID: -6690397494845670841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5f763fb4a0ce520800000000000000
+      internalID: 2732570395229549995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0fb03337f0fe1920800000000000000
+      internalID: 2963070549362786061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0649eae5dd6e630800000000000000
+      internalID: 3956092721417183448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492cbde2f977cc260800000000000000
+      internalID: 7119196636535571092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1bb1172034b531a0800000000000000
+      internalID: -6830355140930585827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4f3bcc3296c3500800000000000000
+      internalID: 377292071271396559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e6e996f5e59abf70800000000000000
+      internalID: 9203833603402360544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60eca56015655a400800000000000000
+      internalID: 334768653307923974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f0f7437f35bb5dc0800000000000000
+      internalID: -3649123788931993355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4359d1e7948c197c0800000000000000
+      internalID: -4066248770564811468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3c0663c58a22b90800000000000000
+      internalID: -7268061734619790354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557fc6c5ff0de84b0800000000000000
+      internalID: -5436177905003727019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e5eff70d3b16640800000000000000
+      internalID: 5071532363477835328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97261634010546e70800000000000000
+      internalID: 9107492377230140025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfb57c2d2a085d90800000000000000
+      internalID: -7108920822668607567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f0065eb86930d10800000000000000
+      internalID: 2090680179622940568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a72ec999c8d57f60800000000000000
+      internalID: 8031563870865598375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984e7abc6b01b2630800000000000000
+      internalID: 3903231879333536905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f18b58da3124810800000000000000
+      internalID: 1747981241366880116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8b66835baa0efc0800000000000000
+      internalID: -3467584017763223315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96faf5d4fe7598570800000000000000
+      internalID: 8469397259553845097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6a834d0f4e425c0800000000000000
+      internalID: -4241013226072398146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c280fd855f98f6a0800000000000000
+      internalID: -6415202479386885434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_24
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f5d9e1793aa1690800000000000000
+      internalID: -7630606749176864980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_25
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da255c96905afb70800000000000000
+      internalID: 8933541418640943829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b975c28b9299a3ec0800000000000000
+      internalID: -3586385748784556133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_27
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20c7c36c664e7420800000000000000
+      internalID: 2629616663775395883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_28
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0ea8ff2cd10bf50800000000000000
+      internalID: 6895043752852381915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_29
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1ecf3a2ae89a640800000000000000
+      internalID: 5091757682906161583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_30
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12296fa94b9544750800000000000000
+      internalID: 6288249611944890913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_31
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1b7d33c40d42830800000000000000
+      internalID: 4045587390991413737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_32
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1893be1fa14769c60800000000000000
+      internalID: 7824569061679511937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71e908e12e6baea0800000000000000
+      internalID: -5860469398186630786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_34
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4b2b28060d21610800000000000000
+      internalID: 1590562731343393997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_35
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6655dc4733af27e40800000000000000
+      internalID: 5652855581213283686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_36
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18afd22f649987200800000000000000
+      internalID: 178060715270994561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e0440dc671ecb50800000000000000
+      internalID: 6615250658771865128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_38
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9875d9c445a12420800000000000000
+      internalID: 2603543774459426972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_39
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4483f25ae71ab7b80800000000000000
+      internalID: -8395939514992871356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_40
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d85a922296c0c510800000000000000
+      internalID: 1567471001272998100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_41
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03008a13b742cf10800000000000000
+      internalID: 2288470395226948366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_42
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62fe4648b1b72330800000000000000
+      internalID: 3686110225037718125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_43
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6eab6ae94f127e0800000000000000
+      internalID: -1791882214477470036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defesa_canhao_lv2_spritesheet_44
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7689ca0697fd91620800000000000000
+      internalID: 2745471160264988775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 72d5a6014aa1cd947a6c252507d5e6a3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      defesa_canhao_lv2_spritesheet_0: -6690397494845670841
+      defesa_canhao_lv2_spritesheet_1: 2732570395229549995
+      defesa_canhao_lv2_spritesheet_10: -4066248770564811468
+      defesa_canhao_lv2_spritesheet_11: -7268061734619790354
+      defesa_canhao_lv2_spritesheet_12: -5436177905003727019
+      defesa_canhao_lv2_spritesheet_13: 5071532363477835328
+      defesa_canhao_lv2_spritesheet_14: 9107492377230140025
+      defesa_canhao_lv2_spritesheet_15: -7108920822668607567
+      defesa_canhao_lv2_spritesheet_16: 2090680179622940568
+      defesa_canhao_lv2_spritesheet_17: 8031563870865598375
+      defesa_canhao_lv2_spritesheet_18: 3903231879333536905
+      defesa_canhao_lv2_spritesheet_19: 1747981241366880116
+      defesa_canhao_lv2_spritesheet_2: 2963070549362786061
+      defesa_canhao_lv2_spritesheet_20: -3467584017763223315
+      defesa_canhao_lv2_spritesheet_21: 8469397259553845097
+      defesa_canhao_lv2_spritesheet_22: -4241013226072398146
+      defesa_canhao_lv2_spritesheet_23: -6415202479386885434
+      defesa_canhao_lv2_spritesheet_24: -7630606749176864980
+      defesa_canhao_lv2_spritesheet_25: 8933541418640943829
+      defesa_canhao_lv2_spritesheet_26: -3586385748784556133
+      defesa_canhao_lv2_spritesheet_27: 2629616663775395883
+      defesa_canhao_lv2_spritesheet_28: 6895043752852381915
+      defesa_canhao_lv2_spritesheet_29: 5091757682906161583
+      defesa_canhao_lv2_spritesheet_3: 3956092721417183448
+      defesa_canhao_lv2_spritesheet_30: 6288249611944890913
+      defesa_canhao_lv2_spritesheet_31: 4045587390991413737
+      defesa_canhao_lv2_spritesheet_32: 7824569061679511937
+      defesa_canhao_lv2_spritesheet_33: -5860469398186630786
+      defesa_canhao_lv2_spritesheet_34: 1590562731343393997
+      defesa_canhao_lv2_spritesheet_35: 5652855581213283686
+      defesa_canhao_lv2_spritesheet_36: 178060715270994561
+      defesa_canhao_lv2_spritesheet_37: 6615250658771865128
+      defesa_canhao_lv2_spritesheet_38: 2603543774459426972
+      defesa_canhao_lv2_spritesheet_39: -8395939514992871356
+      defesa_canhao_lv2_spritesheet_4: 7119196636535571092
+      defesa_canhao_lv2_spritesheet_40: 1567471001272998100
+      defesa_canhao_lv2_spritesheet_41: 2288470395226948366
+      defesa_canhao_lv2_spritesheet_42: 3686110225037718125
+      defesa_canhao_lv2_spritesheet_43: -1791882214477470036
+      defesa_canhao_lv2_spritesheet_44: 2745471160264988775
+      defesa_canhao_lv2_spritesheet_5: -6830355140930585827
+      defesa_canhao_lv2_spritesheet_6: 377292071271396559
+      defesa_canhao_lv2_spritesheet_7: 9203833603402360544
+      defesa_canhao_lv2_spritesheet_8: 334768653307923974
+      defesa_canhao_lv2_spritesheet_9: -3649123788931993355
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

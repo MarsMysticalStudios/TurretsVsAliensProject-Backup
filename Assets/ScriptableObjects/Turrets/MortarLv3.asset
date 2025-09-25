@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53ba13bb97befba4abffee964dbb6122, type: 3}
+  m_Name: MortarLv3
+  m_EditorClassIdentifier: 
+  turretPrefab: {fileID: 8678718069651711240, guid: 7380d042ab428f0408d7d7c74abbb3b2, type: 3}
+  turretIcon: {fileID: -2564187580256311433, guid: 005c8808e9396334ea15ed2f14a1ba28, type: 3}
+  turretName: Mortar
+  turretDescription: Fires two identical shells in sequence for double damage.
+  turretLevel: 3
+  turretHp: 115
+  turretDamage: 145
+  turretDefense: 0
+  turretAttackSpeed: 4
+  turretRange: 9.1
+  turretCost: 50
+  unlockWave: 201
+  turretType: 5

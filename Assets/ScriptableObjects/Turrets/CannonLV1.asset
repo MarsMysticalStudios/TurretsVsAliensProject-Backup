@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53ba13bb97befba4abffee964dbb6122, type: 3}
+  m_Name: CannonLV1
+  m_EditorClassIdentifier: 
+  turretPrefab: {fileID: 2705260518667367728, guid: 31b9396216648b643be3d36079bf0dcd, type: 3}
+  turretIcon: {fileID: 6417956939416859139, guid: e3dc1d9efc752484a924ba8a18d88d80, type: 3}
+  turretName: Cannon
+  turretDescription: A simple, functional cannon with no special features.
+  turretLevel: 1
+  turretHp: 40
+  turretDamage: 60
+  turretDefense: 0
+  turretAttackSpeed: 1.5
+  turretRange: 5
+  turretCost: 20
+  unlockWave: 0
+  turretType: 0
